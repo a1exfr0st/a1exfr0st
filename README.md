@@ -7,7 +7,12 @@ I work as a senior IT admin in 2nd and 3rd level support at an IT service provid
 - A home NAS running TrueNAS, which is going to host Plex, Immich, Paperless-ngx and Pi-hole
 
 ## What I work with
-Windows client and server, Hyper-V, FortiGate and networking in general, Microsoft 365, Docker, TrueNAS
+-  Windows client and server,
+-  Hyper-V,
+-  FortiGate and networking in general,
+-  Microsoft 365,
+-  Docker,
+-  TrueNAS
 
 ## Contact
 The easiest way is to open an issue in one of my repos.
