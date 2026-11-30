@@ -7,7 +7,7 @@ AI automations for everyday admin work
 A home NAS running TrueNAS, which is going to host Plex, Immich, Paperless-ngx and Pi-hole
 
 ## What I work with
-Windows client and server, Hyper-V, FortiGate and networking in general, Microsoft 365, Docker, TrueNAS, [more tools or languages]
+Windows client and server, Hyper-V, FortiGate and networking in general, Microsoft 365, Docker, TrueNAS
 
-Contact
+## Contact
 The easiest way is to open an issue in one of my repos.
